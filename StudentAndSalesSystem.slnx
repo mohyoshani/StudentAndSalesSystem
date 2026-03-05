@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SalesSystem/SalesSystem.csproj" Id="6947164b-d2e4-413e-ad81-0516f0f0b4da" />
+  <Project Path="StudentSystem/StudentSystem.csproj" />
+</Solution>
